@@ -1,0 +1,23 @@
+node_modules
+dist
+.DS_Store
+*.tar.gz
+vite.config.ts.*
+
+# Uploaded images (generated at runtime)
+public/uploads/
+temp/
+
+# Local dev data / Replit cache
+.local/
+server/public
+
+# Environment secrets
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
